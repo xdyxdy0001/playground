@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>开工纪念 · v1</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, "PingFang SC", sans-serif;
+    background: #f0f4f8;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #d8e1ea;
+    border-radius: 16px;
+    padding: 48px 56px;
+    text-align: center;
+    max-width: 420px;
+  }
+  h1 { font-size: 26px; color: #1a2b3c; margin-bottom: 12px; }
+  p { color: #5a6b7c; font-size: 15px; line-height: 1.7; }
+  .v {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #8a9aa8;
+    border-top: 1px dashed #d8e1ea;
+    padding-top: 14px;
+  }
+  button {
+    margin-top: 24px;
+    font-size: 16px;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #fff;
+    cursor: pointer;
+  }
+  button:active { transform: scale(0.97); }
+  #count { font-size: 28px; font-weight: 600; color: #2563eb; margin-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 开工纪念</h1>
+    <p>xdy 的第一个 git 存档点</p>
+    <button id="btn">点我试试</button>
+    <div id="count">0</div>
+    <p class="v">版本 v1 · 2026-12-30</p>
+  </div>
+<script>
+  let n = 0;
+  document.getElementById("btn").addEventListener("click", () => {
+    n++;
+    document.getElementById("count").textContent = n;
+  });
+</script>
+</body>
+</html>
