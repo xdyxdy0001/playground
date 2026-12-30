@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>开工纪念 · v1</title>
+<title>开工纪念 · v2</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
@@ -13,6 +13,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
+    transition: background 0.4s;
   }
   .card {
     background: #ffffff;
@@ -51,13 +52,20 @@
     <p>xdy 的第一个 git 存档点</p>
     <button id="btn">点我试试</button>
     <div id="count">0</div>
-    <p class="v">版本 v1 · 2026-12-30</p>
+    <button id="color" style="background:#16a34a; margin-top:32px;">换个背景颜色</button>
+    <p class="v">版本 v2 · 新增换背景颜色功能 · 2026-12-30</p>
   </div>
 <script>
   let n = 0;
   document.getElementById("btn").addEventListener("click", () => {
     n++;
     document.getElementById("count").textContent = n;
+  });
+  const colors = ["#f0f4f8", "#fdf2e9", "#eaf6ea", "#f3eaff", "#e8f4fd"];
+  let ci = 0;
+  document.getElementById("color").addEventListener("click", () => {
+    ci = (ci + 1) % colors.length;
+    document.body.style.background = colors[ci];
   });
 </script>
 </body>
